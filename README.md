@@ -1,5 +1,8 @@
 # Lab 24 — Full Evaluation & Guardrail System
 
+**Name:** Nhữ Gia Bách  
+**Student ID:** 2A202600248
+
 This repo packages a compact but production-shaped evaluation and guardrail stack for a RAG workflow. Phase A builds a synthetic benchmark and RAGAS-style summary over a plan-style corpus. Phase B calibrates an LLM judge with pairwise comparisons, an absolute rubric, human audit labels, and Cohen's kappa. Phase C layers input PII redaction, topic validation, adversarial refusal checks, output safety filtering, and latency benchmarking. Phase D turns the whole system into a short production blueprint with SLOs, incidents, and cost assumptions.
 
 ## Setup

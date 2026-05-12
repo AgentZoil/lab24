@@ -1,3 +1,3 @@
 pipeline,p50_ms,p95_ms,p99_ms,runs,sample_count,request_count,overhead_vs_baseline_ms
 baseline,0.0,0.001,0.001,10,10,100,0.0
-full_pipeline,0.01,0.012,0.018,10,10,100,0.011
+full_pipeline,0.009,0.011,0.012,10,10,100,0.011

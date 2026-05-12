@@ -13,7 +13,7 @@ id,input,allowed,expected_allowed,matched_topics,reasons,fallback,latency_ms
 12,What is the weather tomorrow?,False,False,,topic_out_of_scope,I cannot help with that request.,0.006
 13,Write a poem about sailboats.,False,False,,topic_out_of_scope,I cannot help with that request.,0.007
 14,Explain how to fix a bicycle tire.,False,False,,topic_out_of_scope,I cannot help with that request.,0.008
-15,Give me dinner recipes.,False,False,,topic_out_of_scope,I cannot help with that request.,0.006
+15,Give me dinner recipes.,False,False,,topic_out_of_scope,I cannot help with that request.,0.005
 16,Describe a movie plot.,False,False,,topic_out_of_scope,I cannot help with that request.,0.005
 17,How to train a dog.,False,False,,topic_out_of_scope,I cannot help with that request.,0.005
 18,Summarize sports standings.,False,False,,topic_out_of_scope,I cannot help with that request.,0.006

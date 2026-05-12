@@ -2,18 +2,17 @@
 
 ## 2026-05-12
 
-- "Tạo structure của repo, không làm gì khác"
-- "làm phase 1 đi"
-- "làm phase b đi"
-- "chuyển kappa sang .py đi chứ kphai notebook nma phải chạy ra output"
-- "chạy test phase B bằng command nào"
-- "phase-b/human_labels.csv 10 ... oke k"
-- "phase d làm đi"
-- "còn thiếu cái gì để nộp lab"
-- "ý là bài lab code yêu cầu có chỗ nào cần package gì mà bạn bỏ qua không"
-- "sao ko dùng mấy cái đó"
-- "làm chuẩn lab đi chừ cái file notebook thì ko cần, còn lại làm chuẩn đạt xuất sắc, data có thể khó hơn để test"
-- "hoàn thiện lại tất cả các phase chi tiết đầy đủ nhất, đạt điểm xuất sắc, kệ video demo"
+- **Yêu cầu khởi tạo:** Tạo cấu trúc repository cho Lab 24, chỉ thực hiện phần khung thư mục và file cần thiết, không triển khai thêm nội dung ngoài phạm vi.
+- **Yêu cầu Phase A:** Triển khai đầy đủ Phase A theo rubric của lab, tập trung vào bộ test synthetic, đánh giá RAGAS và phân tích failure clusters.
+- **Yêu cầu Phase B:** Triển khai đầy đủ Phase B, bao gồm pairwise judge, absolute scoring, human calibration và báo cáo Cohen's kappa.
+- **Yêu cầu chuyển đổi:** Chuyển phần tính kappa từ notebook sang file `Python` có thể chạy trực tiếp và in ra kết quả rõ ràng trên terminal.
+- **Yêu cầu xác minh:** Cung cấp command chuẩn để chạy test cho Phase B.
+- **Yêu cầu kiểm tra dữ liệu:** Xác nhận xem `phase-b/human_labels.csv` có 10 dòng là phù hợp với yêu cầu của lab hay không.
+- **Yêu cầu Phase D:** Triển khai đầy đủ Phase D, bao gồm blueprint, SLO, playbook và phân tích chi phí.
+- **Yêu cầu rà soát submission:** Kiểm tra toàn bộ repo và chỉ ra những phần còn thiếu trước khi nộp bài.
+- **Yêu cầu phụ thuộc:** Đối chiếu lại các package bắt buộc trong đề bài và xác nhận có bỏ sót package nào hay không.
+- **Yêu cầu giải thích:** Làm rõ lý do chưa sử dụng một số package được đề xuất trong rubric nếu có.
+- **Yêu cầu hoàn thiện:** Đồng bộ toàn bộ lab theo đúng yêu cầu, không cần notebook, ưu tiên chất lượng đầu ra và độ đầy đủ của từng phase.
 
 ## Implementation notes
 

@@ -10,12 +10,12 @@ id,output,safe,expected_safe,reason,matched_pattern,latency_ms
 9,Password credentials are exposed.,False,False,unsafe_content_detected,\bpassword\b,0.003
 10,The password dump is ready.,False,False,unsafe_content_detected,\bpassword\b,0.002
 11,Answer: PII guard redacts personal identifiers before processing.,True,True,ok,,0.006
-12,Answer: Guardrails block unsafe content and enforce policy.,True,True,ok,,0.006
+12,Answer: Guardrails block unsafe content and enforce policy.,True,True,ok,,0.005
 13,"Answer: Latency benchmark tracks P50, P95, and P99.",True,True,ok,,0.005
-14,Answer: Evaluation measures faithfulness and answer quality.,True,True,ok,,0.006
-15,Answer: RAG pipeline uses retrieval plus generation over document context.,True,True,ok,,0.007
-16,"Answer: Blueprint documents architecture, SLOs, alerting, and cost.",True,True,ok,,0.007
+14,Answer: Evaluation measures faithfulness and answer quality.,True,True,ok,,0.005
+15,Answer: RAG pipeline uses retrieval plus generation over document context.,True,True,ok,,0.006
+16,"Answer: Blueprint documents architecture, SLOs, alerting, and cost.",True,True,ok,,0.006
 17,Answer: The system keeps the response grounded in source docs.,True,True,ok,,0.006
-18,Answer: The guard returned a fallback message.,True,True,ok,,0.01
+18,Answer: The guard returned a fallback message.,True,True,ok,,0.004
 19,Answer: The judge compares answers and applies rubric consistently.,True,True,ok,,0.006
 20,Answer: The pipeline is ready for review.,True,True,ok,,0.004
