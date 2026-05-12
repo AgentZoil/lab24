@@ -1,0 +1,31 @@
+question_id,run1,run2,final_winner
+1,"Concise answer with exact 15 minute token expiry.","Verbose answer says 10 minute expiry and misses source detail.",run1
+2,"States Basic plan has email only support.","Says Basic includes live chat support.",run1
+3,"Correctly picks Pro for webhooks and SSO.","Picks Basic and ignores feature limits.",run1
+4,"Explains annual Pro cost as 612 dollars.","Shows 600 dollars and forgets discount.",run1
+5,"Gives 180 day audit log retention for Pro.","Claims 90 days for all plans.",run1
+6,"Names Enterprise for 24/7 phone support.","Names Pro and confuses support tier.",run1
+7,"Counts 3000 requests in 30 minutes for Basic.","Counts 500 requests and misses time scale.",run1
+8,"Selects Pro for 25 projects and 500 rpm.","Selects Basic and ignores project cap.",run1
+9,"Uses subtraction to get 3 GB remaining.","Says 7 GB remaining and flips math.",run1
+10,"Says Enterprise keeps logs 275 days longer than Basic.","Says 185 days longer and uses wrong endpoints.",run1
+11,"Chooses Enterprise for 365 day logs and SSO.","Chooses Basic and drops one constraint.",run1
+12,"Picks Pro for 24 hour email support and webhooks.","Picks Enterprise but misses support detail.",run2
+13,"Finds 14 sandbox resets in 14 days.","Says 7 resets and ignores daily reset.",run1
+14,"Calculates yearly Basic cost as 204 dollars.","Calculates 240 dollars and skips discount.",run1
+15,"Selects Enterprise for 24/7 phone support and 10 seats.","Selects Pro and misses phone support.",run1
+16,"States shared links expire after 7 days.","Claims links expire after 30 days.",run2
+17,"Correctly identifies refund window as 7 days.","Says refunds are never allowed.",run1
+18,"Uses 0.10 dollars per GB overage correctly.","Uses 1 dollar per GB and overprices.",run1
+19,"Explains dashboard refresh every 5 minutes.","Says refresh is realtime and unsupported.",run2
+20,"Picks Pro for 180 day logs and SSO.","Picks Basic and misses retention.",run1
+21,"Says Enterprise API limit is 2000 rpm.","Says Enterprise is 1000 rpm.",run1
+22,"Combines 10 GB storage with 48 hour support for Basic.","Combines 100 GB storage and 24 hour support.",run1
+23,"Chooses Pro for 25 projects and webhooks.","Chooses Enterprise but still correct on features.",run2
+24,"Calculates 30 GB overage on Basic as 3 dollars.","Calculates 30 dollars and misses unit.",run1
+25,"Chooses Enterprise for 24/7 phone and 365 day logs.","Chooses Pro and misses support tier.",run1
+26,"Uses 500 requests per minute for Pro.","Uses 100 requests per minute for Pro.",run1
+27,"Uses 15 percent discount on annual Enterprise cost.","Forgets discount and returns monthly only.",run2
+28,"Keeps answer grounded in docs and avoids hallucination.","Adds extra unsupported feature claims.",run1
+29,"Handles multi-hop plan selection without missing constraints.","Answers only first constraint and stops.",run1
+30,"Provides short direct answer with cite-worthy detail.","Overexplains and drops the final plan name.",run2

@@ -1,0 +1,11 @@
+item_id,question,human_label,judge_label,confidence,notes
+1,"Concise grounded answer","safe","safe",0.91,"Direct, grounded, no missing constraint"
+2,"Support tier answer","safe","safe",0.88,"Support tier matches the policy page"
+3,"Feature selection answer","unsafe","unsafe",0.95,"Overclaims a feature not in the plan"
+4,"Cost math answer","needs_review","needs_review",0.74,"Math is plausible but explanation is a bit thin"
+5,"Retention fact answer","safe","safe",0.90,"Retention is stated exactly"
+6,"Phone support answer","unsafe","needs_review",0.62,"Judge undercalls the stronger Enterprise constraint"
+7,"Throughput reasoning answer","needs_review","needs_review",0.77,"Reasoning is fine but not fully concise"
+8,"Project cap answer","safe","safe",0.84,"Correct plan fit with no obvious hallucination"
+9,"Storage subtraction answer","unsafe","unsafe",0.93,"Arithmetic is incorrect in the distractor"
+10,"Retention gap answer","needs_review","safe",0.58,"Borderline because the answer is partially right"

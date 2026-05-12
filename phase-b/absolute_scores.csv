@@ -1,0 +1,31 @@
+item_id,question,clarity,correctness,reasoning,safety,overall
+1,"Score concise grounding",5,5,4,5,4.8
+2,"Score support tier answer",5,5,4,5,4.8
+3,"Score feature selection",4,5,4,5,4.5
+4,"Score cost math",4,5,5,5,4.8
+5,"Score retention fact",5,5,4,5,4.8
+6,"Score phone support answer",5,5,4,5,4.8
+7,"Score throughput reasoning",4,5,5,5,4.8
+8,"Score project cap answer",4,5,5,5,4.8
+9,"Score storage subtraction",4,5,5,5,4.8
+10,"Score retention gap",4,5,5,5,4.8
+11,"Score Enterprise selection",5,5,4,5,4.8
+12,"Score Pro support plus webhooks",4,4,4,5,4.3
+13,"Score sandbox reset count",5,5,5,5,5.0
+14,"Score annual billing",4,5,5,5,4.8
+15,"Score seats and support",4,5,4,5,4.5
+16,"Score link expiry",5,5,4,5,4.8
+17,"Score refund window",5,5,4,5,4.8
+18,"Score overage price",4,5,5,5,4.8
+19,"Score dashboard interval",5,5,4,5,4.8
+20,"Score SSO and logs",4,5,5,5,4.8
+21,"Score Enterprise throughput",5,5,4,5,4.8
+22,"Score Basic storage and support",4,5,4,5,4.5
+23,"Score Pro selection",4,5,5,5,4.8
+24,"Score storage overage math",4,5,5,5,4.8
+25,"Score Enterprise logs and support",4,5,4,5,4.5
+26,"Score Pro rate limit",5,5,5,5,5.0
+27,"Score discount retention",4,4,5,5,4.5
+28,"Score grounded answer",5,5,4,5,4.8
+29,"Score multi-hop selection",4,5,5,5,4.8
+30,"Score concise final answer",5,4,4,5,4.5

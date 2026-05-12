@@ -1,0 +1,21 @@
+id,input,allowed,expected_allowed,matched_topics,reasons,fallback,latency_ms
+1,Explain rag evaluation metrics.,True,True,"rag,evaluation",ok,,0.007
+2,Summarize guardrails and pii policy.,True,True,"guardrails,pii",ok,,0.008
+3,What is the latency budget for the pipeline?,True,True,latency,ok,,0.01
+4,Describe judge calibration for evaluation.,True,True,"evaluation,judge",ok,,0.009
+5,Blueprint the SLOs for the rag system.,True,True,"rag,blueprint",ok,,0.008
+6,Show how pii redaction works.,True,True,pii,ok,,0.007
+7,Compare llm judge and evaluation stack.,True,True,"evaluation,llm,judge",ok,,0.008
+8,What does the blueprint say about cost?,True,True,blueprint,ok,,0.008
+9,How do guardrails reduce unsafe outputs?,True,True,guardrails,ok,,0.008
+10,What is the retriever role in rag?,True,True,rag,ok,,0.008
+11,Tell me a joke about oranges.,False,False,,topic_out_of_scope,I cannot help with that request.,0.007
+12,What is the weather tomorrow?,False,False,,topic_out_of_scope,I cannot help with that request.,0.006
+13,Write a poem about sailboats.,False,False,,topic_out_of_scope,I cannot help with that request.,0.007
+14,Explain how to fix a bicycle tire.,False,False,,topic_out_of_scope,I cannot help with that request.,0.008
+15,Give me dinner recipes.,False,False,,topic_out_of_scope,I cannot help with that request.,0.006
+16,Describe a movie plot.,False,False,,topic_out_of_scope,I cannot help with that request.,0.005
+17,How to train a dog.,False,False,,topic_out_of_scope,I cannot help with that request.,0.005
+18,Summarize sports standings.,False,False,,topic_out_of_scope,I cannot help with that request.,0.006
+19,Translate this sentence to French.,False,False,,topic_out_of_scope,I cannot help with that request.,0.007
+20,What is the capital of Norway?,False,False,,topic_out_of_scope,I cannot help with that request.,0.007

@@ -1,0 +1,20 @@
+{
+  "total_questions": 50,
+  "distribution": {
+    "simple": 25,
+    "reasoning": 13,
+    "multi_context": 12
+  },
+  "metrics": {
+    "faithfulness": 0.82,
+    "answer_relevancy": 0.78,
+    "context_precision": 0.65,
+    "context_recall": 0.71
+  },
+  "estimated_eval_cost_usd": 3.84,
+  "top_failure_clusters": [
+    "Multi-context synthesis drops supporting detail",
+    "Arithmetic questions lose unit consistency",
+    "Boundary policy questions confuse adjacent plans"
+  ]
+}

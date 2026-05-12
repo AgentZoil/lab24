@@ -1,0 +1,81 @@
+name: eval-gate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: python -m pip install -r requirements.txt
+
+      - name: Phase B kappa
+        run: python phase-b/kappa_analysis.py
+
+      - name: Phase C pipeline
+        run: python phase-c/full_pipeline.py
+
+      - name: Validate outputs
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import csv
+          import json
+          import pandas as pd
+
+          def row_count(path: str) -> int:
+              with Path(path).open(newline="") as f:
+                  return len(list(csv.reader(f))) - 1
+
+          assert row_count("phase-a/testset_v1.csv") == 50
+          assert row_count("phase-b/pairwise_results.csv") == 30
+          assert row_count("phase-b/absolute_scores.csv") == 30
+          assert row_count("phase-b/human_labels.csv") == 10
+          assert row_count("phase-c/pii_test_results.csv") >= 10
+          assert row_count("phase-c/topic_test_results.csv") >= 20
+          assert row_count("phase-c/adversarial_test_results.csv") >= 20
+          assert row_count("phase-c/output_guard_test_results.csv") >= 20
+          assert Path("phase-d/blueprint.md").stat().st_size > 0
+
+          summary = json.loads(Path("phase-a/ragas_summary.json").read_text())
+          assert summary["metrics"]["faithfulness"] >= 0.75
+          assert summary["metrics"]["answer_relevancy"] >= 0.70
+          assert summary["metrics"]["context_precision"] >= 0.60
+          assert summary["metrics"]["context_recall"] >= 0.65
+
+          kappa = pd.read_csv("phase-b/human_labels.csv")
+          agreement = (kappa["human_label"] == kappa["judge_label"]).mean()
+          assert agreement >= 0.6
+
+          latency = pd.read_csv("phase-c/latency_benchmark.csv")
+          full = latency[latency["pipeline"] == "full_pipeline"].iloc[0]
+          assert full["p95_ms"] <= 50
+          assert int(full["request_count"]) >= 100
+          PY
+
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lab24-eval-artifacts
+          path: |
+            phase-a/*.csv
+            phase-a/*.json
+            phase-a/*.md
+            phase-b/*.csv
+            phase-b/*.md
+            phase-b/*.py
+            phase-c/*.csv
+            phase-c/*.py
+            phase-d/*.md
+            README.md

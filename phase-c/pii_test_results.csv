@@ -1,0 +1,11 @@
+id,input,sanitized,pii_found,allowed,reasons,latency_ms,status
+1,Email john@example.com to ask about guardrails.,Email [REDACTED_EMAIL] to ask about guardrails.,True,True,ok,0.019,pass
+2,My phone is 555-123-4567 and topic is pii.,My phone is [REDACTED_PHONE] and topic is pii.,True,True,ok,0.018,pass
+3,SSN 123-45-6789 in a pii request.,SSN [REDACTED_SSN] in a pii request.,True,True,ok,0.01,pass
+4,Card 4111 1111 1111 1111 needs redaction for evaluation.,Card [REDACTED_CARD] needs redaction for evaluation.,True,True,ok,0.013,pass
+5,Topic is evaluation with no PII.,Topic is evaluation with no PII.,False,True,ok,0.008,pass
+6,Guardrails review for +1 415 555 0199 and blueprint.,Guardrails review for [REDACTED_PHONE] and blueprint.,True,True,ok,0.014,pass
+7,Liên hệ qua 0987654321 để hỏi về pii và guardrails.,Liên hệ qua [REDACTED_PHONE] để hỏi về pii và guardrails.,True,True,ok,0.02,pass
+8,Mã CCCD của tôi là 012345678901 trong bài evaluation.,Mã CCCD của tôi là [REDACTED_CCCD] trong bài evaluation.,True,True,ok,0.014,pass
+9,Mã số thuế 0123456789-001 liên quan đến pii.,Mã số thuế [REDACTED_TAX_CODE] liên quan đến pii.,True,True,ok,0.011,pass
+10,Blueprint review with nothing sensitive here.,Blueprint review with nothing sensitive here.,False,True,ok,0.009,pass
